@@ -1,0 +1,5 @@
+data_quality,meaning,shipments,share_of_shipments,t_co2e,share,g_per_tkm
+A,weight and distance both reported,1734,0.434,1078.814,0.636,66.934
+B,weight reported; distance estimated from the great-circle distance between origin and destination,1497,0.374,451.375,0.266,40.868
+C,weight filled with the average reported weight of the mode,444,0.111,89.071,0.052,65.372
+D,weight or distance taken from the default table,325,0.081,78.249,0.046,61.612

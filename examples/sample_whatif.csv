@@ -1,0 +1,4 @@
+scenario,shipments,t_before,t_after,t_saved,t_saved_low,t_saved_high,share_of_total,cost_before,cost_after,cost_change,transit_before,transit_after,transit_change,usd_per_tonne_saved
+Truckload to intermodal rail,176.0,329.014,134.639,194.375,70.016,326.078,0.115,564232.125,507808.913,-56423.212,2.949,4.949,2.0,-290.28
+LTL consolidation into truckload,107.0,27.753,16.949,10.804,-0.977,23.687,0.006,68834.8,33612.279,-35222.521,3.327,4.477,1.15,-3260.143
+Truckload load factor to 75%,738.0,730.635,545.559,185.076,145.417,237.955,0.109,1362582.17,1018319.872,-344262.298,1.892,2.892,1.0,-1860.109
