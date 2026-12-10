@@ -3,6 +3,8 @@
 **Shipment-level greenhouse gas accounting for a US shipper's freight: how much each shipment emitted, how good
 the data behind that figure is, which lanes and carriers drive the total, and what the options to cut it cost.**
 
+![The Freight Emissions dashboard overview, running on the simulated sample data](docs/dashboard.jpg)
+
 For every shipment the calculation is the common activity-based one: weight times distance gives tonne-km, and
 tonne-km times an emission factor for the mode (truckload, LTL, intermodal rail, air, ocean, parcel) gives kg
 of CO2e, adjusted for load factor and empty running where they are known. Around that it keeps two things in
