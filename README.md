@@ -3,6 +3,8 @@
 **Shipment-level greenhouse gas accounting for a US shipper's freight: how much each shipment emitted, how good
 the data behind that figure is, which lanes and carriers drive the total, and what the options to cut it cost.**
 
+**[Try the live dashboard](https://supplylens-freight-emissions.streamlit.app)** — runs in your browser on simulated data, nothing to install.
+
 ![The Freight Emissions dashboard overview, running on the simulated sample data](docs/dashboard.jpg)
 
 For every shipment the calculation is the common activity-based one: weight times distance gives tonne-km, and
